@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style3.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Калькулятор продуктивности</h1>
+
+        <label>Работа (часы):</label>
+        <input type="number" id="work" min="0 " value="0">
+
+        <label>Учёба (часы):</label>
+        <input type="number" id="study" min="0" value="0">
+
+        <label>Отдых (часы):</label>
+        <input type="number" id="rest" min="0" value="0">
+
+        <label> Развлечения (часы):</label>
+        <input type="number" id="fun" min="0" value="0">
+
+        <button id="calculateBtn">Рассчитать</button>
+
+        <div id="result"></div>
+        <canvas id="chart" width="300" height="300"></canvas>
+    </div>
+    <script src="calcul.js"></script>
+    
+</body>
+</html>

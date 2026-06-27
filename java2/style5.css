@@ -1,0 +1,47 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    margin: 20px;
+}
+
+h1, h2 {
+    text-align: center;
+}
+
+.quote-section {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+#quote {
+    margin-top: 15px;
+    font-size: 18px;
+    font-style: italic;
+}
+
+.cards-container {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    padding: 15px;
+}
+
+.card {
+    background: white;
+    min-width: 280px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    margin: 15px auto;
+}
+
+.hidden {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: 0.7s;
+}
+
+.show {
+    opacity: 1;
+    transform: translateY(0);
+}

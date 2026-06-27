@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <title>Планировщик задач</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1>Планировщик задач</h1>
+
+    <div class="form">
+      <input type="text" id="taskInput" placeholder="Название задачи" />
+
+      <select id="category">
+        <option value="Работа">Работа</option>
+        <option value="Учёба">Учёба</option>
+        <option value="Отдых">Отдых</option>
+        <option value="Спорт">Спорт</option>
+      </select>
+
+      <select id="priority">
+        <option value="Низкий">Низкий</option>
+        <option value="Средний">Средний</option>
+        <option value="Высокий">Высокий</option>
+      </select>
+
+      <input type="number" id="timer" placeholder="Минуты" min="1" />
+
+      <button onclick="addTask()">Добавить</button>
+    </div>
+
+    <ul id="taskList"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

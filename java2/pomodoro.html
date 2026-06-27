@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style4.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Таймер Pomodoro</h1>
+
+        <div class="settings">
+            <label>Рабочий интервал (мин):</label>
+            <input type="number" id="workTime" value="25" min="1">
+
+            <label>Перерыв (мин):</label>
+            <input type="number" id="breakTime" value="5" min="1">
+        </div>
+        <div id="timer">25:00</div>
+
+        <div class="progress-container">
+            <div id="progressBar"></div>
+        </div> 
+
+        <div class="buttons">
+            <button id="startBtn">Старт</button>
+            <button id="pauseBtn">Пауза</button>
+            <button id="resetBtn">Сброс</button>
+        </div>
+
+        <h3 id="mode">Режим: Работа</h3>
+    </div>
+    <script src="pom.js"></script>
+    
+</body>
+</html>
